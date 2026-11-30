@@ -5,9 +5,7 @@ authors:
   - family-names: Rizvi
     given-names: Qaim Mehdi
     orcid: "https://orcid.org/0000-0002-0443-5314"
-  - family-names: Chakravarty
-    given-names: Supriya
-  - family-names: Talat
-    given-names: Sana
+  - family-names: Fatima
+    given-names: Tahzeeb
 license: MIT
 repository-code: "https://github.com/Dr-Qaim-Mehdi/heartecg-image-benchmark"

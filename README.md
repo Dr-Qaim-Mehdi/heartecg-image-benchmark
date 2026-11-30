@@ -2,7 +2,7 @@
 
 Code and results for the manuscript
 
-> Q. M. Rizvi, S. Chakravarty, S. Talat, *Heart-disease classification and myocardial-infarction detection from
+> Q. M. Rizvi, T. Fatima, *Heart-disease classification and myocardial-infarction detection from
 > 12-lead ECG images: a patient-disjoint benchmark of classical, convolutional, transformer and fusion models
 > with zero-shot testing on real printouts* (submitted to Biomedical Signal Processing and Control, 2026).
 

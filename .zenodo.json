@@ -5,8 +5,7 @@
   "upload_type": "software",
   "creators": [
     {"name": "Rizvi, Qaim Mehdi", "affiliation": "Brainware University, Kolkata, India", "orcid": "0000-0002-0443-5314"},
-    {"name": "Chakravarty, Supriya", "affiliation": "Brainware University, Kolkata, India"},
-    {"name": "Talat, Sana", "affiliation": "Brainware University, Kolkata, India"}
+    {"name": "Fatima, Tahzeeb", "affiliation": "Khwaja Moinuddin Chishti Language University, Lucknow, India"}
   ],
   "keywords": ["electrocardiogram", "ECG images", "myocardial infarction", "deep learning", "PTB-XL", "external validation", "benchmark"]
 }

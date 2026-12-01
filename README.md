@@ -14,7 +14,8 @@ ECG printouts from a separate, publicly available dataset.
 
 Headline results: ConvNeXt-T reaches a macro-AUROC of 0.936 on the PTB-XL test fold (MI AUROC 0.939) and a
 zero-shot AUROC of 0.96 for infarction vs normal on real printouts; the fusion network gives no gain over the
-single backbone, while printout randomisation is decisive for robustness and transfer.
+single backbone, and a single-seed TriStream-ECG model trained without printout randomisation reached an AUROC
+of 0.91 on real printouts, compared with 0.96 for the three-seed ensemble trained with it.
 
 ## Contents
 
@@ -23,7 +24,7 @@ single backbone, while printout randomisation is decisive for robustness and tra
 | `code/heartecg.py` | The complete pipeline: data preparation, rendering, training, evaluation, figures |
 | `code/HeartECG_Colab.ipynb` | Self-contained Google Colab notebook that runs every stage on a GPU runtime |
 | `results/results.json` | All numbers reported in the paper, as produced by `heartecg.py analyse` |
-| `figures/` | The figures of the paper as produced by the pipeline |
+| `figures/` | Original study figures; Figures 1, 4 and 5 were redrawn for the manuscript |
 
 ## Reproducing the study
 

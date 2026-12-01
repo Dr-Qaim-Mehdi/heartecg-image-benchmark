@@ -7,5 +7,6 @@ authors:
     orcid: "https://orcid.org/0000-0002-0443-5314"
   - family-names: Fatima
     given-names: Tehzeeb
+version: 1.0.1
 license: MIT
 repository-code: "https://github.com/Dr-Qaim-Mehdi/heartecg-image-benchmark"

@@ -24,7 +24,8 @@ of 0.91 on real printouts, compared with 0.96 for the three-seed ensemble traine
 | `code/heartecg.py` | The complete pipeline: data preparation, rendering, training, evaluation, figures |
 | `code/HeartECG_Colab.ipynb` | Self-contained Google Colab notebook that runs every stage on a GPU runtime |
 | `results/results.json` | All numbers reported in the paper, as produced by `heartecg.py analyse` |
-| `figures/` | Original study figures; Figures 1, 4 and 5 were redrawn for the manuscript |
+| `figures/` | The six figures used in the manuscript |
+| `figures/original_run/` | Earlier versions of the figures. Figures 1, 3, 4 and 5 were redrawn for the manuscript; Figures 2 and 6 have new layouts, and their rendered PTB-XL images are from the original run |
 
 ## Reproducing the study
 
@@ -41,6 +42,12 @@ Stages are resumable; finished runs are skipped. The same stages can be run loca
 python heartecg.py data && python heartecg.py ml && python heartecg.py train_all && \
 python heartecg.py explain && python heartecg.py analyse
 ```
+
+## Software versions
+
+The software versions used in the original run were not recorded. Newer software may draw the lead labels in a
+different font, so newly rendered images may differ slightly from those used in the study. The saved results are not
+affected.
 
 ## Data
 

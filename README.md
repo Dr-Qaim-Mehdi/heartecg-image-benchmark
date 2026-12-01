@@ -2,15 +2,15 @@
 
 Code and results for the manuscript
 
-> Q. M. Rizvi, T. Fatima, *Heart-disease classification and myocardial-infarction detection from
-> 12-lead ECG images: a patient-disjoint benchmark of classical, convolutional, transformer and fusion models
-> with zero-shot testing on real printouts* (submitted to Biomedical Signal Processing and Control, 2026).
+> Q. M. Rizvi, T. Fatima, *Myocardial Infarction Detection and Heart Disease Classification from 12-Lead
+> ECG Images: A Patient-Disjoint Benchmark with External Testing on Real Printouts* (manuscript in
+> preparation, 2026).
 
 PTB-XL 12-lead signals are rendered as realistic 3x4 printout images with printout randomisation, and classical
 machine-learning pipelines (HOG/LBP/ink-geometry descriptors with LR, SVM, RF, XGBoost), four pretrained deep
 backbones (ResNet-50, EfficientNetV2-S, ConvNeXt-T, ViT-S/16), a three-stream fusion network (TriStream-ECG)
 and a 1-D signal reference are compared under one patient-disjoint protocol, then applied zero-shot to 928 real
-ECG printouts from an independent hospital.
+ECG printouts from a separate, publicly available dataset.
 
 Headline results: ConvNeXt-T reaches a macro-AUROC of 0.936 on the PTB-XL test fold (MI AUROC 0.939) and a
 zero-shot AUROC of 0.96 for infarction vs normal on real printouts; the fusion network gives no gain over the

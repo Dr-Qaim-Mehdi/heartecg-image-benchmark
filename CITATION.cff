@@ -2,11 +2,20 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the manuscript below."
 title: "HeartECG: a patient-disjoint benchmark of ECG-image models with zero-shot testing on real printouts"
 authors:
+  - family-names: Albejaidi
+    given-names: Fahad
+    affiliation: "Qassim University"
   - family-names: Rizvi
     given-names: Qaim Mehdi
     orcid: "https://orcid.org/0000-0002-0443-5314"
+    affiliation: "Brainware University"
+  - family-names: Pasha
+    given-names: Syed Arif
+    orcid: "https://orcid.org/0000-0001-7880-5691"
+    affiliation: "Qassim University"
   - family-names: Fatima
     given-names: Tehzeeb
-version: 1.0.1
+    affiliation: "Khwaja Moinuddin Chishti Language University"
+version: 1.1.0
 license: MIT
 repository-code: "https://github.com/Dr-Qaim-Mehdi/heartecg-image-benchmark"

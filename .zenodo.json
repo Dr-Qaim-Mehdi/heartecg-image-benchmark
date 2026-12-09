@@ -1,11 +1,38 @@
 {
   "title": "HeartECG: a patient-disjoint benchmark of ECG-image models with zero-shot testing on real printouts",
-  "description": "Code, Colab notebook and result files for the manuscript 'Myocardial Infarction Detection and Heart Disease Classification from 12-Lead ECG Images: A Patient-Disjoint Benchmark with External Testing on Real Printouts' (manuscript in preparation). PTB-XL signals are rendered as realistic 3x4 printout images with printout randomisation; classical ML pipelines, four pretrained deep backbones, a three-stream fusion network and a 1-D signal reference are compared under one patient-disjoint protocol and applied zero-shot to 928 real ECG printouts.",
+  "description": "Code, Colab notebooks and result files for the manuscript 'Myocardial Infarction Detection and Heart Disease Classification from 12-Lead ECG Images: A Patient-Disjoint Benchmark with External Testing on Real Printouts' (manuscript, 2026). PTB-XL signals are rendered as realistic 3x4 printout images with printout randomisation; classical ML pipelines, four pretrained deep backbones, a three-stream fusion network and a 1-D signal reference are compared under one patient-disjoint protocol and applied zero-shot to 928 real ECG printouts. Version 1.1.0 adds the planned second stage: five new seeds for nine model configurations, six unfamiliar simulated image problems, and zero-shot testing on 17,958 ECGs from a public angiography cohort. This research was funded by Qassim University, Saudi Arabia.",
   "license": "MIT",
   "upload_type": "software",
   "creators": [
-    {"name": "Rizvi, Qaim Mehdi", "affiliation": "Brainware University, Kolkata, India", "orcid": "0000-0002-0443-5314"},
-    {"name": "Fatima, Tehzeeb", "affiliation": "Khwaja Moinuddin Chishti Language University, Lucknow, India"}
+    {
+      "name": "Albejaidi, Fahad",
+      "affiliation": "Qassim University, Buraydah, Saudi Arabia"
+    },
+    {
+      "name": "Rizvi, Qaim Mehdi",
+      "affiliation": "Brainware University, Kolkata, India",
+      "orcid": "0000-0002-0443-5314"
+    },
+    {
+      "name": "Pasha, Syed Arif",
+      "affiliation": "Qassim University, Buraydah, Saudi Arabia",
+      "orcid": "0000-0001-7880-5691"
+    },
+    {
+      "name": "Fatima, Tehzeeb",
+      "affiliation": "Khwaja Moinuddin Chishti Language University, Lucknow, India"
+    }
   ],
-  "keywords": ["electrocardiogram", "ECG images", "myocardial infarction", "deep learning", "PTB-XL", "external validation", "benchmark"]
+  "keywords": [
+    "electrocardiogram",
+    "ECG images",
+    "myocardial infarction",
+    "deep learning",
+    "PTB-XL",
+    "external validation",
+    "benchmark",
+    "acute myocardial infarction",
+    "replication"
+  ],
+  "version": "1.1.0"
 }
